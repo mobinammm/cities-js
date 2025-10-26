@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+        }
+
+        header {
+            padding: 50px;
+            text-align: center;
+            background-color: black;
+            color: white;
+
+        }
+
+        main {
+            display: grid;
+            grid-template-areas: 'sidebar citydatalls citydatalls';
+        }
+
+        aside {
+            grid-area: sidebar;
+            background-color: #999;
+            padding: 30px;
+        }
+
+        aside>a {
+            display: block;
+            padding: 5px;
+        }
+
+        section {
+            grid-area: citydatalls;
+            padding: 30px;
+            background-color: darkgray;
+        }
+
+        footer>h2 {
+            background-color: black;
+            color: #f2f2f2;
+            text-align: center;
+            padding: 30px;
+
+        }
+
+        @media(max-widht:700px) {
+            min {
+                grid-template-areas:
+                    'sidebar'
+                    'citydatalls';
+
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>cities</h1>
+    </header>
+    <main>
+        <aside>
+            <a href="#" onclick="getcityname(0)">london</a>
+            <a href="#" onclick="getcityname(1)">paris</a>
+            <a href="#" onclick="getcityname(2)">tokyo</a>
+        </aside>
+        <section>
+            <h2 id="cname">london</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione totam temporibus numquam sunt libero,
+                repudiandae doloremque cupiditate, animi recusandae quia eveniet ab nobis alias, rerum corrupti
+                obcaecati vero veritatis necessitatibus.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione totam temporibus numquam sunt libero,
+                repudiandae doloremque cupiditate, animi recusandae quia eveniet ab nobis alias, rerum corrupti
+                obcaecati vero veritatis necessitatibus.</p>
+
+        </section>
+    </main>
+    <footer>
+        <h2>footer</h2>
+    </footer>
+
+    <script>
+        let cityname = document.getElementById("cname");
+        let info= document.g
+        let cities = [
+            {
+                city: "london",
+                info: "London, the capital of England and the United Kingdom, is a 21st-century city with history stretching back to Roman times. At its centre stand the imposing Houses of",
+                detail:"At its centre stand the imposing Houses of Parliament, the iconic Big Ben clock tower and"
+
+            },
+            {
+                city: "paris",
+                info: "London, the capital of England and the United Kingdom, is a 21st-century city with history stretching back to Roman times.",
+                detail: "At its centre stand the imposing Houses of Parliament, the iconic Big Ben clock tower and"
+
+            },
+     {
+                city: "Tokyo",
+                info: "London, the capital of England and the United Kingdom, is a 21st-century city with history stretching back to Roman times.",
+                detail: "At its centre stand the imposing Houses of Parliament, the iconic Big Ben clock tower and"
+
+            }
+        ];
+
+        function getcityname(para) {
+            cityname.textContent = cities[para].city;
+            cityname.textContent = cities[para].city;
+            cityname.textContent = cities[para].city;
+        }
+
+
+    </script>
+</body>
+
+</html>
